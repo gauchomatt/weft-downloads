@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.34</title>
-            <pubDate>Mon, 30 Nov 2026 11:13:27 -0700</pubDate>
-            <sparkle:version>146</sparkle:version>
-            <sparkle:shortVersionString>1.1.34</sparkle:shortVersionString>
+            <title>1.1.35</title>
+            <pubDate>Mon, 30 Nov 2026 11:54:11 -0700</pubDate>
+            <sparkle:version>147</sparkle:version>
+            <sparkle:shortVersionString>1.1.35</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.34
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.35
 
-- Choose one worktree location in Settings for new actors across all your projects.
-- This update requires a location migration for existing assigned actors before workspace activity resumes. Review the folders, finish active tasks and stop services, then migrate. Local changes and files stay intact, and an interrupted migration can resume safely.
-- Restore individual Grok Bot avatars with the current Grok Bot app. The app logo remains the fallback when an avatar is unavailable.
+- A simpler worktree cleanup screen, with a small illustration and one action to organize your workspaces.
+- Keep new worktree folders easy to browse: repository name, then actor name, with no added identifiers. Each actor reuses its folder across branches.
+- Your main repositories stay in place, and local work is preserved during the move.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.34/Weft-1.1.34-arm64.dmg" length="20606718" type="application/octet-stream" sparkle:edSignature="i/098op0zrTuH1SNxfhB6XBAya2unx5BLQtLwzo/J1pRc5IQD5nmzbK80+KPV7cxxUE4YrNUwIkG1I/3hOU7AQ=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.35/Weft-1.1.35-arm64.dmg" length="20664298" type="application/octet-stream" sparkle:edSignature="guHdwljONi/wJqhTQCYrMnxtcFBLJ7lX71HVD9xaBd7FBEK8ZNxIkT1xSDJ3A+GbQRpGgO3ozD1FCUeq0EFXCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: U78aTm7k4S3ajwOkedAvKoWXNVbQ4JhIXGU/DJet4TZY3K4wEu8qJXt45ODEVdVEIPtyrjPLsPumq0j1Bz2WAw==
-length: 1710
+edSignature: IMuUMe9pLs+rP7nEdzNxixq97L0v6Tpi8lo77lPTz2V9ZS8Wdgrm7OqCqQWfi0Tr2/J7rm+v+pHwk+CyhXY7Ag==
+length: 1569
 -->
