@@ -4,21 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.33</title>
-            <pubDate>Mon, 23 Nov 2026 08:49:34 -0700</pubDate>
-            <sparkle:version>145</sparkle:version>
-            <sparkle:shortVersionString>1.1.33</sparkle:shortVersionString>
+            <title>1.1.34</title>
+            <pubDate>Mon, 30 Nov 2026 11:13:27 -0700</pubDate>
+            <sparkle:version>146</sparkle:version>
+            <sparkle:shortVersionString>1.1.34</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.33
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.34
 
-- Keep one main Weft window when reopening the app or using the Dock, menu bar, hotkey, or notifications.
-- Restore the main window after closing or minimizing it, even when Settings or another auxiliary window is open.
+- Choose one worktree location in Settings for new actors across all your projects.
+- This update requires a location migration for existing assigned actors before workspace activity resumes. Review the folders, finish active tasks and stop services, then migrate. Local changes and files stay intact, and an interrupted migration can resume safely.
+- Restore individual Grok Bot avatars with the current Grok Bot app. The app logo remains the fallback when an avatar is unavailable.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.33/Weft-1.1.33-arm64.dmg" length="20478355" type="application/octet-stream" sparkle:edSignature="69yAHsob7HqzElLfzP+Sy6pWMBTETmmNUEAQpYbS24Hr3wFYC18LT7ibVpyYTbeZlsMYOb986l16aUtonuUfCw=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.34/Weft-1.1.34-arm64.dmg" length="20606718" type="application/octet-stream" sparkle:edSignature="i/098op0zrTuH1SNxfhB6XBAya2unx5BLQtLwzo/J1pRc5IQD5nmzbK80+KPV7cxxUE4YrNUwIkG1I/3hOU7AQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FhnWchBZc4fRYc3Af0klrCSOd14wFF1A9O5ar0QdGfgimX9+0tUvWpeFEk1DBBHnOjeMNrxYwDx8INgAkTn6Aw==
-length: 1446
+edSignature: U78aTm7k4S3ajwOkedAvKoWXNVbQ4JhIXGU/DJet4TZY3K4wEu8qJXt45ODEVdVEIPtyrjPLsPumq0j1Bz2WAw==
+length: 1710
 -->
