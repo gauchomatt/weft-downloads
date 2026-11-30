@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.35</title>
-            <pubDate>Mon, 30 Nov 2026 11:54:11 -0700</pubDate>
-            <sparkle:version>147</sparkle:version>
-            <sparkle:shortVersionString>1.1.35</sparkle:shortVersionString>
+            <title>1.1.36</title>
+            <pubDate>Mon, 30 Nov 2026 12:26:06 -0700</pubDate>
+            <sparkle:version>148</sparkle:version>
+            <sparkle:shortVersionString>1.1.36</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.35
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.36
 
-- A simpler worktree cleanup screen, with a small illustration and one action to organize your workspaces.
-- Keep new worktree folders easy to browse: repository name, then actor name, with no added identifiers. Each actor reuses its folder across branches.
-- Your main repositories stay in place, and local work is preserved during the move.
+- Existing conversations keep reaching their workspaces after worktrees move, with their chat IDs and history preserved.
+- Weft reconnects old workspace addresses automatically after migration and on update. Files remain in the managed repository/actor folders.
+- Use `weft conversation relink --all` to repair migrated workspace addresses, or add `--dry-run` to check first. Existing files and unrelated folders are never replaced.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.35/Weft-1.1.35-arm64.dmg" length="20664298" type="application/octet-stream" sparkle:edSignature="guHdwljONi/wJqhTQCYrMnxtcFBLJ7lX71HVD9xaBd7FBEK8ZNxIkT1xSDJ3A+GbQRpGgO3ozD1FCUeq0EFXCg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.36/Weft-1.1.36-arm64.dmg" length="20682215" type="application/octet-stream" sparkle:edSignature="tTnAzTkCzB8s+M+0zkDqOOhtR6XUGNMOv8Wsu4hvI3hMmgi7rHmXpQyGL/JqixuKSGt86H7m6KL439NYdzdZDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IMuUMe9pLs+rP7nEdzNxixq97L0v6Tpi8lo77lPTz2V9ZS8Wdgrm7OqCqQWfi0Tr2/J7rm+v+pHwk+CyhXY7Ag==
-length: 1569
+edSignature: 10gc3sZp0+cFWdcFEtmr6cdk7YbGp+Eb+iQ1jVkg1vd8u9zW87lhqi0kxGRILdh28GSXFphXLx4CN9kQox/HBQ==
+length: 1659
 -->
