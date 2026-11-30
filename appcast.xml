@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.37</title>
-            <pubDate>Mon, 30 Nov 2026 12:52:56 -0700</pubDate>
-            <sparkle:version>149</sparkle:version>
-            <sparkle:shortVersionString>1.1.37</sparkle:shortVersionString>
+            <title>1.1.38</title>
+            <pubDate>Mon, 30 Nov 2026 13:27:36 -0700</pubDate>
+            <sparkle:version>150</sparkle:version>
+            <sparkle:shortVersionString>1.1.38</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.37
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.38
 
-- Choose Cursor, Codex, or Claude Code when creating a local actor, then connect and open its workspace in one step.
-- New actor worktrees use your global worktree location, organized by repository and actor name.
-- Opening retries reuse the prepared checkout and preserve its branch, changes, and actor identity. Missing apps and launch failures show a clear recovery action.
+- Cursor conversations can resume and use their existing claims with their own valid saved receipt, without being blocked by a redundant context-file requirement.
+- Claims belonging to another conversation, stale receipts and unsafe receipt files remain blocked.
+- Hook feedback now explains how to retry a missing task context without disabling the hook or bypassing the claim requirement.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.37/Weft-1.1.37-arm64.dmg" length="20694112" type="application/octet-stream" sparkle:edSignature="H8s5AspHNog+wD6ALFMag+pdiUCYj79qb5BEPM6QUd0hZtjagHL/YSTQkDP+wng8+KJPzI42YyTBTMyO4KjrDA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.38/Weft-1.1.38-arm64.dmg" length="20699989" type="application/octet-stream" sparkle:edSignature="hI4iQT5TkaotH6IKWOpqaNj/nKUwtZXoU43YsTPaUzf7zwKmPteKEiYGjOqmZiurHXQiosVBmTBrg7z26bXZDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: CpNuNYqCEcULcspXQJ1G6y0nuMs4UrCZLV5hGbn2x8xcXwXPVkiLEjmaPxkIF5aVoJ2hsoBBtEKsNMvdfvbHCw==
-length: 1603
+edSignature: zgUOFONtcCtEbBbSj6/VM2fXMbHCehnFI99lUsbAKSaae3ExxQ6BECLUXheH5xBJ5/N5b6ERIZprui/z6mnHBg==
+length: 1617
 -->
