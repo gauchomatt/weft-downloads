@@ -4,21 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.40</title>
-            <pubDate>Tue, 01 Dec 2026 12:38:33 -0700</pubDate>
-            <sparkle:version>152</sparkle:version>
-            <sparkle:shortVersionString>1.1.40</sparkle:shortVersionString>
+            <title>1.1.41</title>
+            <pubDate>Tue, 01 Dec 2026 13:02:48 -0700</pubDate>
+            <sparkle:version>153</sparkle:version>
+            <sparkle:shortVersionString>1.1.41</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.40
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.41
 
-- Record Cursor-compatible conversations on session start and before MCP calls, including hosted sessions that provide a working directory without a workspace roots list.
-- Update saved conversation paths when a registered checkout moves so its conversations remain visible in Weft’s relink review.
+- Keep authenticated local MCP sessions usable after idle periods and Weft restarts, so compatible clients can resume their existing claims without hitting a stale-session error.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.40/Weft-1.1.40-arm64.dmg" length="20706569" type="application/octet-stream" sparkle:edSignature="dKDTm2Hvt7XAzhsVA46xtJ07RMNzNju4O9HaErWRsK9pY7ZemlD4Mc146yeqTtamct4nVp//smAmM0He5+LpAg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.41/Weft-1.1.41-arm64.dmg" length="20707441" type="application/octet-stream" sparkle:edSignature="8gynnd8KcbFnQHnKO4tsuGqBUA+XDIwn/LORPmVWsGrNX4Ye11zIRz9U52F0ugqULpncvv3wNWmya5fh/UrODQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HORmB8gjEE4BZcgJo9YCrBYrBaNMID1mmbiNvJoR5Y0eFDRwOo1dlJWhz9q9fn4w3fL4FsSoXWeRzgS1e3cSCA==
-length: 1527
+edSignature: 5Q5e1H7fxqmdcOHzRv3Vp4rnOZQxi+stjgr4+egs8y3lFM5ty3JSsvS1sXjGnXf1FuA3+vGq/KINnR5Ghok1BA==
+length: 1405
 -->
