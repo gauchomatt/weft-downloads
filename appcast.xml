@@ -4,22 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.39</title>
-            <pubDate>Tue, 01 Dec 2026 11:08:18 -0700</pubDate>
-            <sparkle:version>151</sparkle:version>
-            <sparkle:shortVersionString>1.1.39</sparkle:shortVersionString>
+            <title>1.1.40</title>
+            <pubDate>Tue, 01 Dec 2026 12:38:33 -0700</pubDate>
+            <sparkle:version>152</sparkle:version>
+            <sparkle:shortVersionString>1.1.40</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.39
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.40
 
-- Child tools no longer inherit a launching agent’s temporary Git configuration, including its credential helper overrides. Explicit project configuration and empty environment values remain supported.
-- Cursor MCP HTTP errors now explain rejected authentication, request origins, and missing or expired sessions.
-- Cursor’s stdio fallback reconnects after its HTTP session expires and reports connection failures more clearly.
+- Record Cursor-compatible conversations on session start and before MCP calls, including hosted sessions that provide a working directory without a workspace roots list.
+- Update saved conversation paths when a registered checkout moves so its conversations remain visible in Weft’s relink review.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.39/Weft-1.1.39-arm64.dmg" length="20707522" type="application/octet-stream" sparkle:edSignature="7V1DQcPIhMEDHjkdYJi6soshCW7U4+XwKv6SGVFZDyzsgd0KOpeg99eGnmbi18cS3kc7BTTPANMIPWyNJyejBA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.40/Weft-1.1.40-arm64.dmg" length="20706569" type="application/octet-stream" sparkle:edSignature="dKDTm2Hvt7XAzhsVA46xtJ07RMNzNju4O9HaErWRsK9pY7ZemlD4Mc146yeqTtamct4nVp//smAmM0He5+LpAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: V1u2txMl+Q46xpb8qMeONkByoL3jm/8lCKUhh1k8hw0BZQ87W4GCC+LKrdo2V6x+5hBw2Tu0LmvqwsNVepJXAw==
-length: 1658
+edSignature: HORmB8gjEE4BZcgJo9YCrBYrBaNMID1mmbiNvJoR5Y0eFDRwOo1dlJWhz9q9fn4w3fL4FsSoXWeRzgS1e3cSCA==
+length: 1527
 -->
