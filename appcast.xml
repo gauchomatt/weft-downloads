@@ -4,20 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.48</title>
-            <pubDate>Wed, 02 Dec 2026 10:58:44 -0700</pubDate>
-            <sparkle:version>160</sparkle:version>
-            <sparkle:shortVersionString>1.1.48</sparkle:shortVersionString>
+            <title>1.1.49</title>
+            <pubDate>Wed, 02 Dec 2026 11:12:23 -0700</pubDate>
+            <sparkle:version>161</sparkle:version>
+            <sparkle:shortVersionString>1.1.49</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Docker readiness
+            <description sparkle:format="markdown"><![CDATA[## Tauri desktop launch
 
-- Check Docker when opening Requirements and start the selected Colima profile from that tab.
+- See whether Cargo is available in Requirements and install Rust with Homebrew from Weft.
+- Start the renderer and other project services while completing the Rust requirement for native Launch.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.48/Weft-1.1.48-arm64.dmg" length="20006755" type="application/octet-stream" sparkle:edSignature="5eZexG+zW7Wc2j4HzXdB6WVno37Ar1RTePx6ILd6Rzd2ugDjHs9bRSacAUFu+8Gotchfehys+MOSjY1J/rqaCg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.49/Weft-1.1.49-arm64.dmg" length="20028933" type="application/octet-stream" sparkle:edSignature="2aEyqk6addOEV0iv9Ww58wvNbOgsmZKZbvCBh8KC3vDghQQ6xnHSIGLyjWl2x5nZaMqH0kFPnVEtgzxhpso9AQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8PfGS0aur8RlUD5/2+YWCgbpXgysoPBQs00f8+bR6EzmgKIEv3yCCyBQirBS5b1BI/bzMhUxLfGOPnACSZWeBw==
-length: 1326
+edSignature: nmZG4I+dQdkGJuaF4Qs1KDvMWUZCCJMbqcZvI+CtRk6G1lOuT/b2/UpkQs7Cd2q+uKOh/s9uwKC1DuksJYyRAQ==
+length: 1432
 -->
