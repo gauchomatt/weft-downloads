@@ -4,20 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.43</title>
-            <pubDate>Tue, 01 Dec 2026 16:02:06 -0700</pubDate>
-            <sparkle:version>155</sparkle:version>
-            <sparkle:shortVersionString>1.1.43</sparkle:shortVersionString>
+            <title>1.1.44</title>
+            <pubDate>Wed, 02 Dec 2026 09:33:58 -0700</pubDate>
+            <sparkle:version>156</sparkle:version>
+            <sparkle:shortVersionString>1.1.44</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.43
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.44
 
-- When an optional service quits normally after startup, Weft shows it as Stopped and keeps the other services running.
+- The Beta Dock icon now matches the size of the regular Weft icon.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.43/Weft-1.1.43-arm64.dmg" length="20726167" type="application/octet-stream" sparkle:edSignature="h447LqCAPucTN1D2l+gupXxReBLOilDeDdFliOmIuDJ3T3LSC0NR+AGvu/CuS+UrhYy5mekGz/3sGgzvCg2hAQ=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.44/Weft-1.1.44-arm64.dmg" length="19978279" type="application/octet-stream" sparkle:edSignature="sHijTQbfGzud2X90Zkrr7EZlbcR/t/xAIr8s/rpdWJY2xA2m7nz7hJS6Dn4z0AZoougTdeiQ5Ca29vyqoBIwCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ha0iIh+PaoE3iZUOF2/L8VAqRpu586pThvri6DXz3B+mDOsCeRq6CWRWP+PsQU8K8S7awA4/CGc+vhzxAXnsCQ==
-length: 1346
+edSignature: VTlTn4YaiWB9TMYlHqgV1XKXnbb8S6NACin3WfMgPHrBIiObGEGuet3K0ioPuD4niFurok+p90V4Ibgd5+gfCQ==
+length: 1294
 -->
