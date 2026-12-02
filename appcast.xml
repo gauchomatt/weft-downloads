@@ -4,20 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.47</title>
-            <pubDate>Wed, 02 Dec 2026 10:52:23 -0700</pubDate>
-            <sparkle:version>159</sparkle:version>
-            <sparkle:shortVersionString>1.1.47</sparkle:shortVersionString>
+            <title>1.1.48</title>
+            <pubDate>Wed, 02 Dec 2026 10:58:44 -0700</pubDate>
+            <sparkle:version>160</sparkle:version>
+            <sparkle:shortVersionString>1.1.48</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[## Docker readiness
 
-- Check Docker in the Requirements tab and start the selected Colima profile when the engine is unreachable.
+- Check Docker when opening Requirements and start the selected Colima profile from that tab.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.47/Weft-1.1.47-arm64.dmg" length="20011899" type="application/octet-stream" sparkle:edSignature="nZ8uWaBB+MTSoZraxHD6gNfK7c1BS7VVUvkzVSPkoAnbJJlDIM+7OtGsg2ov22gZKe73v96ZjbMrrAM2WX1yBA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.48/Weft-1.1.48-arm64.dmg" length="20006755" type="application/octet-stream" sparkle:edSignature="5eZexG+zW7Wc2j4HzXdB6WVno37Ar1RTePx6ILd6Rzd2ugDjHs9bRSacAUFu+8Gotchfehys+MOSjY1J/rqaCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7bqLNZx7VL5uRdP3VPNTMGYahX1rztpA2LJzFE4CeKfh9L+4H2tKMxG0V7AmoODGOi0cMcJxRkDwnCZjKA3qDg==
-length: 1341
+edSignature: 8PfGS0aur8RlUD5/2+YWCgbpXgysoPBQs00f8+bR6EzmgKIEv3yCCyBQirBS5b1BI/bzMhUxLfGOPnACSZWeBw==
+length: 1326
 -->
