@@ -4,21 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.49</title>
-            <pubDate>Wed, 02 Dec 2026 11:12:23 -0700</pubDate>
-            <sparkle:version>161</sparkle:version>
-            <sparkle:shortVersionString>1.1.49</sparkle:shortVersionString>
+            <title>1.1.50</title>
+            <pubDate>Wed, 02 Dec 2026 11:50:18 -0700</pubDate>
+            <sparkle:version>162</sparkle:version>
+            <sparkle:shortVersionString>1.1.50</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Tauri desktop launch
+            <description sparkle:format="markdown"><![CDATA[## Service credentials
 
-- See whether Cargo is available in Requirements and install Rust with Homebrew from Weft.
-- Start the renderer and other project services while completing the Rust requirement for native Launch.
+- Load saved credential requirements when opening Requirements and show the Keychain entry sheet when requested.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.49/Weft-1.1.49-arm64.dmg" length="20028933" type="application/octet-stream" sparkle:edSignature="2aEyqk6addOEV0iv9Ww58wvNbOgsmZKZbvCBh8KC3vDghQQ6xnHSIGLyjWl2x5nZaMqH0kFPnVEtgzxhpso9AQ=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.50/Weft-1.1.50-arm64.dmg" length="20025525" type="application/octet-stream" sparkle:edSignature="60xfmHhIs261t3yiNp782ewGMjtWXRMow5yFjHlGYexq4nb4wbAbCicNm0KxqGzn8GZWbFQ1z1SZHZo0kbPwCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nmZG4I+dQdkGJuaF4Qs1KDvMWUZCCJMbqcZvI+CtRk6G1lOuT/b2/UpkQs7Cd2q+uKOh/s9uwKC1DuksJYyRAQ==
-length: 1432
+edSignature: fSRAAGg7vLDp8U9//2iTRHV7ebvxOUY1TtMjnW6f89lYaiaWCpkjnXFz1hdpLIoy35gVnDRyu0rik2d6ffoEBQ==
+length: 1348
 -->
