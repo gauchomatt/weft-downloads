@@ -4,20 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.46</title>
-            <pubDate>Wed, 02 Dec 2026 10:39:23 -0700</pubDate>
-            <sparkle:version>158</sparkle:version>
-            <sparkle:shortVersionString>1.1.46</sparkle:shortVersionString>
+            <title>1.1.47</title>
+            <pubDate>Wed, 02 Dec 2026 10:52:23 -0700</pubDate>
+            <sparkle:version>159</sparkle:version>
+            <sparkle:shortVersionString>1.1.47</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.46
+            <description sparkle:format="markdown"><![CDATA[## Docker readiness
 
-- Restore individual avatars from Grok Bot 1.6 in the regular Weft app.
+- Check Docker in the Requirements tab and start the selected Colima profile when the engine is unreachable.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.46/Weft-1.1.46-arm64.dmg" length="19967689" type="application/octet-stream" sparkle:edSignature="Ww4k9+QIWJNqRgfYmc9Wl13MQk2XOfSTjsttY0esAggZQ7Ty+FYzhabkeTNfdi0FcmyKW+TangdjfCpmmquCBg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.47/Weft-1.1.47-arm64.dmg" length="20011899" type="application/octet-stream" sparkle:edSignature="nZ8uWaBB+MTSoZraxHD6gNfK7c1BS7VVUvkzVSPkoAnbJJlDIM+7OtGsg2ov22gZKe73v96ZjbMrrAM2WX1yBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OxpJPmohrPoHyMGCBoL4XqWT3zW8AlnZ+dwwiwHROvfLNbK6RFV8CWbAZrUTe4hZpQx82W1pU+5WeC0vKhiVBg==
-length: 1298
+edSignature: 7bqLNZx7VL5uRdP3VPNTMGYahX1rztpA2LJzFE4CeKfh9L+4H2tKMxG0V7AmoODGOi0cMcJxRkDwnCZjKA3qDg==
+length: 1341
 -->
