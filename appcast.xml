@@ -4,20 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.44</title>
-            <pubDate>Wed, 02 Dec 2026 09:33:58 -0700</pubDate>
-            <sparkle:version>156</sparkle:version>
-            <sparkle:shortVersionString>1.1.44</sparkle:shortVersionString>
+            <title>1.1.45</title>
+            <pubDate>Wed, 02 Dec 2026 10:05:11 -0700</pubDate>
+            <sparkle:version>157</sparkle:version>
+            <sparkle:shortVersionString>1.1.45</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.44
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.45
 
-- The Beta Dock icon now matches the size of the regular Weft icon.
+- Subagent task names and checkout details are available from the actor’s sidebar badge, keeping the sidebar to one row per actor.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.44/Weft-1.1.44-arm64.dmg" length="19978279" type="application/octet-stream" sparkle:edSignature="sHijTQbfGzud2X90Zkrr7EZlbcR/t/xAIr8s/rpdWJY2xA2m7nz7hJS6Dn4z0AZoougTdeiQ5Ca29vyqoBIwCA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.45/Weft-1.1.45-arm64.dmg" length="19967382" type="application/octet-stream" sparkle:edSignature="c4A7m5KpbvWxUmi5dkYCh8ODg63MpWW5aH67uRoF5sAIag3xBKhJp4LRz7CQSIkSYRu6zZaLP3xfH3mCB+PhDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VTlTn4YaiWB9TMYlHqgV1XKXnbb8S6NACin3WfMgPHrBIiObGEGuet3K0ioPuD4niFurok+p90V4Ibgd5+gfCQ==
-length: 1294
+edSignature: /s5RvM7V9BxSvYbMVcu5OFUk9n8mUj+hHvyVJGtYCshci2WJwrnpsNWrvTt7xWQVfZQRG4HrgNN+Jt/t8LB/Cg==
+length: 1359
 -->
