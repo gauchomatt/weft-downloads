@@ -4,18 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.53</title>
-            <pubDate>Thu, 03 Dec 2026 22:06:02 -0700</pubDate>
-            <sparkle:version>165</sparkle:version>
-            <sparkle:shortVersionString>1.1.53</sparkle:shortVersionString>
+            <title>1.1.54</title>
+            <pubDate>Thu, 03 Dec 2026 22:53:43 -0700</pubDate>
+            <sparkle:version>166</sparkle:version>
+            <sparkle:shortVersionString>1.1.54</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Delegated child agents can register and finish helpers using their own claim receipt without also passing a context file. Read-only helper listing no longer resumes a claim. Local claim validation errors now report their actual cause and return structured errors with --json. Checkout, session and current-claim validation remain enforced.
+            <description sparkle:format="markdown"><![CDATA[Choose who reviews routine recipe changes for each project: you, the working agent, a designated CI agent, or either agent. Select the allowed categories in Requirements. Health checks, local preview links, required services, and worktree port mappings are the recommended starting scope; committed package scripts and private recipes are optional.
+
+Covered changes follow your policy. Changes outside it return to you. CI reviewers inspect the diff and approve using their own current checkout claim. Policy changes, stale recipes, and missing reviewers cannot silently retain delegated authority. Requirements keeps a history of agent decisions without adding delegated requests to your action badge.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.53/Weft-1.1.53-arm64.dmg" length="20152065" type="application/octet-stream" sparkle:edSignature="XKSERYAFzBySHU7wcSz8NyIqgOgWstVzqv7FQAxja96rffZKdI3hLt0JxMAIcoU25t9X9bPXXJELtTgz/5XpBA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.54/Weft-1.1.54-arm64.dmg" length="20360213" type="application/octet-stream" sparkle:edSignature="S8NPxlWN/NPGD2+yQ/K5brfJuuiJL5qgMwDoi0wM+7aM5HqCDPJ2h52T7FRKftu35/ewLqoj1ghUaFFCH+/qCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: daMlSxIcSkb9xKvlguM6xolxOexC/WX5TSNQB/HNa/fZpd7ylTqOkA/lfnqEnt+Idkb7rGCAV4Ktbcc2BAUlBg==
-length: 1551
+edSignature: TR8mdae+lzdOhydhtpiyvx/dK+aCkvxtmqZsg6XkxuMT5KqrJUO2iBCT5jS3XpWw7WCyDENdF082h/ZvMA03AQ==
+length: 1914
 -->
