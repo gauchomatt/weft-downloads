@@ -4,26 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.58</title>
-            <pubDate>Fri, 04 Dec 2026 15:32:19 -0700</pubDate>
-            <sparkle:version>170</sparkle:version>
-            <sparkle:shortVersionString>1.1.58</sparkle:shortVersionString>
+            <title>1.1.59</title>
+            <pubDate>Fri, 04 Dec 2026 16:40:45 -0700</pubDate>
+            <sparkle:version>171</sparkle:version>
+            <sparkle:shortVersionString>1.1.59</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Open a project or select an actor. Weft prepares its tools and dependencies and manages the services declared by its recipe. The main view now focuses on your project and preview; service controls and logs are available from Project Details. Required keys can be saved directly in the actor view with Save and Continue.
+            <description sparkle:format="markdown"><![CDATA[The services column and Info, Activity, Requirements, and Logs tabs are back. Workspace problems remain visible above every tab, with recovery progress, relevant diagnostics, and a copyable support report. A running server no longer hides a crashed app or failed project checks.
 
-Worktree organization runs automatically when checkouts are idle. Busy actors stay usable at their current paths, and new actors use the chosen worktree folder. Active task reservations are preserved.
+Weft attempts recovery for recognized service, app-launch, and setup failures, respecting paused services and restart preferences. Saving a required key with Save and Continue resumes startup. Failures that need more work remain visible with their error details.
 
-Routine service changes from a claimed CLI agent can be applied and started automatically under the default checkout rules. Explicit owner review policies remain in effect. Weft prepares dependencies after branch changes and attempts one dependency repair for recognized missing installed-module errors before retrying.
+Assigned agents can refresh workspace settings derived from an approved recipe and continue their operation using their own claim. Weft records the change and clears matching requests for settings already applied. Explicit owner review policies remain in effect; approving a remaining setup request continues its pending start.
 
-Grokbot portraits remain visible when actors use Claude Code or Cursor. Running desktop previews use the hover-to-open interaction without the extra control strip.
-
-After updating, quit and reopen Weft once to activate the new background service tools.
+After updating, quit and reopen Weft once.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.58/Weft-1.1.58-arm64.dmg" length="20578504" type="application/octet-stream" sparkle:edSignature="rQyp8D9kqjPb3It66l2Fa17HZZ/UgUT9IIvi2Cica0arw+Thhsh1+OTrdy0HRcj3nih2UV7gvL7addP2ICmDDQ=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.59/Weft-1.1.59-arm64.dmg" length="20616579" type="application/octet-stream" sparkle:edSignature="kSDPA+Zx8t76Y/hatai7wsuMMa5SDMqJnw0Frf+hnpNM+q+nhIA9sevW7hcEaHyqwjn4ppqU0ELcHgVoKUHACw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VCINGkdZEkf2AKqyOV8R27etY18TGxmF8ekEDNdyBrbW3p6rkx27ir6rbtHv65vcJ3gOYKRnwMW6utwIUtnYCg==
-length: 2308
+edSignature: f7XiD1GkolugHlYJWcYVF9HQZy8YIgyxpALnenHdsvl6OqA/m7ewEx4HTk8FwvlHaYxKKdDbwzsRg0MmqVNTDg==
+length: 2127
 -->
