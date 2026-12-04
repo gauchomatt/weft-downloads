@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.51</title>
-            <pubDate>Thu, 03 Dec 2026 21:14:59 -0700</pubDate>
-            <sparkle:version>163</sparkle:version>
-            <sparkle:shortVersionString>1.1.51</sparkle:shortVersionString>
+            <title>1.1.52</title>
+            <pubDate>Thu, 03 Dec 2026 21:38:04 -0700</pubDate>
+            <sparkle:version>164</sparkle:version>
+            <sparkle:shortVersionString>1.1.52</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Worktree previews now follow renamed checkout hostnames while preserving earlier actor aliases. Automatic routing selects an assigned web service, and readiness reports missing listeners and failing HTTP checks. Reviewed fixed-endpoint services retain their port settings.
+            <description sparkle:format="markdown"><![CDATA[Parents can issue checkout-scoped claim contexts for child agents without sharing lease tokens. Conflicting claims identify the holder and refuse access. Finished helper cleanup discards ignored build output while preserving unsaved files, stashes and unpushed commits. Finished helpers are checked for completed pull requests and cleaned up when safe.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.51/Weft-1.1.51-arm64.dmg" length="20090472" type="application/octet-stream" sparkle:edSignature="0xYIAK5uPjCkRO76KoozNGx/nS6zl0HTRTKY9dwcrxyzLSnBrUo9HYck298FYl7I7nug039xEDjB/JueKawwDw=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.52/Weft-1.1.52-arm64.dmg" length="20145651" type="application/octet-stream" sparkle:edSignature="k2xqxWppU32pUTQ4tPp5sPQNGw+o4sEoNjcg+pTDiVz+GLNotFY+rf/AlXrYrwyKYZ5eaHevRDCApRUU3En1DA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: eCBo/qdKVklTwPmQh/b53k35+e8iw+u/pxleBa1x0szcbPVSWN0BJLk7n/8kJrBfXNGkPUBkIuN28IQ17LuoCQ==
-length: 1484
+edSignature: n2ivekaRTx6nI5cBs6C9XVzIyWLCKwa+vabrUKYEWij8BGX/ljzvifuj2JXbugH6ZuwzJitzY3mqLgKi7PYMBQ==
+length: 1564
 -->
