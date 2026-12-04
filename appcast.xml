@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.52</title>
-            <pubDate>Thu, 03 Dec 2026 21:38:04 -0700</pubDate>
-            <sparkle:version>164</sparkle:version>
-            <sparkle:shortVersionString>1.1.52</sparkle:shortVersionString>
+            <title>1.1.53</title>
+            <pubDate>Thu, 03 Dec 2026 22:06:02 -0700</pubDate>
+            <sparkle:version>165</sparkle:version>
+            <sparkle:shortVersionString>1.1.53</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Parents can issue checkout-scoped claim contexts for child agents without sharing lease tokens. Conflicting claims identify the holder and refuse access. Finished helper cleanup discards ignored build output while preserving unsaved files, stashes and unpushed commits. Finished helpers are checked for completed pull requests and cleaned up when safe.
+            <description sparkle:format="markdown"><![CDATA[Delegated child agents can register and finish helpers using their own claim receipt without also passing a context file. Read-only helper listing no longer resumes a claim. Local claim validation errors now report their actual cause and return structured errors with --json. Checkout, session and current-claim validation remain enforced.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.52/Weft-1.1.52-arm64.dmg" length="20145651" type="application/octet-stream" sparkle:edSignature="k2xqxWppU32pUTQ4tPp5sPQNGw+o4sEoNjcg+pTDiVz+GLNotFY+rf/AlXrYrwyKYZ5eaHevRDCApRUU3En1DA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.53/Weft-1.1.53-arm64.dmg" length="20152065" type="application/octet-stream" sparkle:edSignature="XKSERYAFzBySHU7wcSz8NyIqgOgWstVzqv7FQAxja96rffZKdI3hLt0JxMAIcoU25t9X9bPXXJELtTgz/5XpBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: n2ivekaRTx6nI5cBs6C9XVzIyWLCKwa+vabrUKYEWij8BGX/ljzvifuj2JXbugH6ZuwzJitzY3mqLgKi7PYMBQ==
-length: 1564
+edSignature: daMlSxIcSkb9xKvlguM6xolxOexC/WX5TSNQB/HNa/fZpd7ylTqOkA/lfnqEnt+Idkb7rGCAV4Ktbcc2BAUlBg==
+length: 1551
 -->
