@@ -4,24 +4,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.57</title>
-            <pubDate>Fri, 04 Dec 2026 14:51:08 -0700</pubDate>
-            <sparkle:version>169</sparkle:version>
-            <sparkle:shortVersionString>1.1.57</sparkle:shortVersionString>
+            <title>1.1.58</title>
+            <pubDate>Fri, 04 Dec 2026 15:32:19 -0700</pubDate>
+            <sparkle:version>170</sparkle:version>
+            <sparkle:shortVersionString>1.1.58</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Worktree organization now continues when saved projects have matching repository names, including multiple saved entries for the same checkout. Weft keeps existing folder assignments and automatically chooses distinct readable names for additional entries.
+            <description sparkle:format="markdown"><![CDATA[Open a project or select an actor. Weft prepares its tools and dependencies and manages the services declared by its recipe. The main view now focuses on your project and preview; service controls and logs are available from Project Details. Required keys can be saved directly in the actor view with Save and Continue.
 
-Adding the same checkout through a filesystem alias reuses its saved project entry. Existing repository files, actor worktrees, and local changes are preserved.
+Worktree organization runs automatically when checkouts are idle. Busy actors stay usable at their current paths, and new actors use the chosen worktree folder. Active task reservations are preserved.
 
-Changing the destination clears old move previews, and previews of interrupted migrations now match the saved migration plan.
+Routine service changes from a claimed CLI agent can be applied and started automatically under the default checkout rules. Explicit owner review policies remain in effect. Weft prepares dependencies after branch changes and attempts one dependency repair for recognized missing installed-module errors before retrying.
 
-After updating, quit and reopen Weft once, then retry Continue Organizing. Keep your original worktree folders in place.
+Grokbot portraits remain visible when actors use Claude Code or Cursor. Running desktop previews use the hover-to-open interaction without the extra control strip.
+
+After updating, quit and reopen Weft once to activate the new background service tools.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.57/Weft-1.1.57-arm64.dmg" length="20580403" type="application/octet-stream" sparkle:edSignature="D9iYqva5u1a1ZinMoTIs1OrHEoWM5V1ow1g1Yz+0KHOyA8OIdc/Vkgr92ZRtihOCeo9iFThabHHSUM4PO9fuBg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.58/Weft-1.1.58-arm64.dmg" length="20578504" type="application/octet-stream" sparkle:edSignature="rQyp8D9kqjPb3It66l2Fa17HZZ/UgUT9IIvi2Cica0arw+Thhsh1+OTrdy0HRcj3nih2UV7gvL7addP2ICmDDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IZL6F6aPKTdOhTq/7OvlN/NSLLWPMN1oyyO+Qsy2Zj50KaGVvPmjiaeFT5Sn5bfhBRQ2EeDk/HHj4YqMGot+Cw==
-length: 1879
+edSignature: VCINGkdZEkf2AKqyOV8R27etY18TGxmF8ekEDNdyBrbW3p6rkx27ir6rbtHv65vcJ3gOYKRnwMW6utwIUtnYCg==
+length: 2308
 -->
