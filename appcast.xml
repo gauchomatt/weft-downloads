@@ -4,24 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.56</title>
-            <pubDate>Fri, 04 Dec 2026 14:03:47 -0700</pubDate>
-            <sparkle:version>168</sparkle:version>
-            <sparkle:shortVersionString>1.1.56</sparkle:shortVersionString>
+            <title>1.1.57</title>
+            <pubDate>Fri, 04 Dec 2026 14:51:08 -0700</pubDate>
+            <sparkle:version>169</sparkle:version>
+            <sparkle:shortVersionString>1.1.57</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[First setup now offers Set Up and Start. Weft installs missing tools, prepares the project, and installs or starts container support automatically, with progress in the app. A separate Docker installation is no longer required when Weft manages the engine.
+            <description sparkle:format="markdown"><![CDATA[Worktree organization now continues when saved projects have matching repository names, including multiple saved entries for the same checkout. Weft keeps existing folder assignments and automatically chooses distinct readable names for additional entries.
 
-Node actor worktrees now allocate separate ports for nested local servers and keep internal connections within the correct worktree. Main and other actors can continue running alongside them. Nested Vite previews keep their assigned preview port when a launch script requests port zero.
+Adding the same checkout through a filesystem alias reuses its saved project entry. Existing repository files, actor worktrees, and local changes are preserved.
 
-Setup steps verify their required files and dependency folders before showing Installed. Missing outputs can be repaired from setup.
+Changing the destination clears old move previews, and previews of interrupted migrations now match the saved migration plan.
 
-After updating, quit and reopen Weft once before retrying project setup so the new background service tools are active.
+After updating, quit and reopen Weft once, then retry Continue Organizing. Keep your original worktree folders in place.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.56/Weft-1.1.56-arm64.dmg" length="20576849" type="application/octet-stream" sparkle:edSignature="ZdCcJOPjb66dNhXDlrLXFeLOks1cCgnkl/yMitfO9dYFIzMixgCnH37/brLH7HiuE247WFaydZ6rFEPknpSLDg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.57/Weft-1.1.57-arm64.dmg" length="20580403" type="application/octet-stream" sparkle:edSignature="D9iYqva5u1a1ZinMoTIs1OrHEoWM5V1ow1g1Yz+0KHOyA8OIdc/Vkgr92ZRtihOCeo9iFThabHHSUM4PO9fuBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aC5PndsuH6VlESXRt+jiJJMoq6a69AIbCOpGbyDWA7eMPNGu3A2Vfry2JH+PDDOfjEojK8IBaQmQX4G7FNxbAA==
-length: 2011
+edSignature: IZL6F6aPKTdOhTq/7OvlN/NSLLWPMN1oyyO+Qsy2Zj50KaGVvPmjiaeFT5Sn5bfhBRQ2EeDk/HHj4YqMGot+Cw==
+length: 1879
 -->
