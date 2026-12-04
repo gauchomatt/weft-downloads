@@ -4,22 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.55</title>
-            <pubDate>Fri, 04 Dec 2026 12:53:24 -0700</pubDate>
-            <sparkle:version>167</sparkle:version>
-            <sparkle:shortVersionString>1.1.55</sparkle:shortVersionString>
+            <title>1.1.56</title>
+            <pubDate>Fri, 04 Dec 2026 14:03:47 -0700</pubDate>
+            <sparkle:version>168</sparkle:version>
+            <sparkle:shortVersionString>1.1.56</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Add personal API keys directly in Weft. Open Main → Requirements → Credentials & Connectivity → Add API Key…, choose the service, and save your key to macOS Keychain. The form starts with Anthropic and supports other environment variables. No requirements file import is needed for projects without declared credential requirements.
+            <description sparkle:format="markdown"><![CDATA[First setup now offers Set Up and Start. Weft installs missing tools, prepares the project, and installs or starts container support automatically, with progress in the app. A separate Docker installation is no longer required when Weft manages the engine.
 
-Worktree migration now includes reservation recovery. Review the project, agent and task for each reserved workspace, then choose Release Reservations and Continue to release those reservations and resume organizing. No Terminal commands or separate Notifications approvals are needed.
+Node actor worktrees now allocate separate ports for nested local servers and keep internal connections within the correct worktree. Main and other actors can continue running alongside them. Nested Vite previews keep their assigned preview port when a launch script requests port zero.
 
-Changed reservations require a fresh review. Running previews, open terminals, Git locks and occupied destination folders still block a move, with the reason shown directly in the migration assistant.
+Setup steps verify their required files and dependency folders before showing Installed. Missing outputs can be repaired from setup.
+
+After updating, quit and reopen Weft once before retrying project setup so the new background service tools are active.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.55/Weft-1.1.55-arm64.dmg" length="20440066" type="application/octet-stream" sparkle:edSignature="xH+pMm3EDLZBSGk67Qzxysg2lpFYBR4LzUYZL3axrgpV4NnARQe2fGJ5vILbZeL/WjCUUbgyiDz5DuotdHi7DQ=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.56/Weft-1.1.56-arm64.dmg" length="20576849" type="application/octet-stream" sparkle:edSignature="ZdCcJOPjb66dNhXDlrLXFeLOks1cCgnkl/yMitfO9dYFIzMixgCnH37/brLH7HiuE247WFaydZ6rFEPknpSLDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EMh7ZTEFd/Zz1ygEkhNvIjW0i5utjWgM0xOf5DUpPgyqU016fCDb0FkZh+FB4d+5E2/LEWvuCwf1YbsBfKNkDA==
-length: 2041
+edSignature: aC5PndsuH6VlESXRt+jiJJMoq6a69AIbCOpGbyDWA7eMPNGu3A2Vfry2JH+PDDOfjEojK8IBaQmQX4G7FNxbAA==
+length: 2011
 -->
