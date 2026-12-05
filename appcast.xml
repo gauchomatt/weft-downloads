@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.61</title>
-            <pubDate>Sat, 05 Dec 2026 10:27:24 -0700</pubDate>
-            <sparkle:version>173</sparkle:version>
-            <sparkle:shortVersionString>1.1.61</sparkle:shortVersionString>
+            <title>1.1.62</title>
+            <pubDate>Sat, 05 Dec 2026 11:26:54 -0700</pubDate>
+            <sparkle:version>174</sparkle:version>
+            <sparkle:shortVersionString>1.1.62</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Workspace issues now appear in a compact notice. Open Details to see recovery actions, service output, and the support report without moving the tabs or preview. When a service reports an occupied port, Weft explains which port blocked startup.
+            <description sparkle:format="markdown"><![CDATA[Weft now picks up its updated service helper automatically and restores running project services. You can run agents side by side without quitting and reopening Weft after an update.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.61/Weft-1.1.61-arm64.dmg" length="20633562" type="application/octet-stream" sparkle:edSignature="AxWPHm+rrRuau8TUH7Y3KJVfth6ouX9nmbCGn+Ek3WL7sNAvr5/Swxe08l2fZEJbh47SfClx0r2A6UurEunrCQ=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.62/Weft-1.1.62-arm64.dmg" length="20636154" type="application/octet-stream" sparkle:edSignature="rXeZnySI/SzcUI5mxEg9edhAdqj/ANCvPHW6qvl5Ru9dxulK1rE9IkmdPjuVIKSjGrf05VR44xe+uo2t7+TXBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7HZq6uUTUmr+jSGgXCEXxlY4U0owyL30eZ76vn6gbPz925Wkbhl2872DRjFUSbNReBsBLqUazU0cTt7n6ToSCA==
-length: 1456
+edSignature: 9+ztFeRE3pgNNKYFeQL4PJXNKwIdK4fjs8jh5OJ+4DpKmDrU2rFkkQvzytbid8BWukjG4uJ5MMZ+pXjLKRqgDg==
+length: 1394
 -->
