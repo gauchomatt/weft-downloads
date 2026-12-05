@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.62</title>
-            <pubDate>Sat, 05 Dec 2026 11:26:54 -0700</pubDate>
-            <sparkle:version>174</sparkle:version>
-            <sparkle:shortVersionString>1.1.62</sparkle:shortVersionString>
+            <title>1.1.63</title>
+            <pubDate>Sat, 05 Dec 2026 12:02:03 -0700</pubDate>
+            <sparkle:version>175</sparkle:version>
+            <sparkle:shortVersionString>1.1.63</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Weft now picks up its updated service helper automatically and restores running project services. You can run agents side by side without quitting and reopening Weft after an update.
+            <description sparkle:format="markdown"><![CDATA[Actor workspaces now get separate local storage for supported package services. Weft checks that the API responds before marking the service ready.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.62/Weft-1.1.62-arm64.dmg" length="20636154" type="application/octet-stream" sparkle:edSignature="rXeZnySI/SzcUI5mxEg9edhAdqj/ANCvPHW6qvl5Ru9dxulK1rE9IkmdPjuVIKSjGrf05VR44xe+uo2t7+TXBQ=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.63/Weft-1.1.63-arm64.dmg" length="20684063" type="application/octet-stream" sparkle:edSignature="rZZX/X8DnYk6eWc3pS3ZisaahdLjpZyWNsZX8rCZPCmoDZJB8UaYF7XaCiT+wgmuSVtxOJUgqhb6hGDtn25UBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9+ztFeRE3pgNNKYFeQL4PJXNKwIdK4fjs8jh5OJ+4DpKmDrU2rFkkQvzytbid8BWukjG4uJ5MMZ+pXjLKRqgDg==
-length: 1394
+edSignature: a3VdE49y4diqxf3PQrOjIA+3JPQFGMFt2Yace5obTW+4WyR88jRxYR0eW9w1z2YCQ6VrYXYF5EvASqg3wIvJCw==
+length: 1359
 -->
