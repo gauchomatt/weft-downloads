@@ -4,24 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.59</title>
-            <pubDate>Fri, 04 Dec 2026 16:40:45 -0700</pubDate>
-            <sparkle:version>171</sparkle:version>
-            <sparkle:shortVersionString>1.1.59</sparkle:shortVersionString>
+            <title>1.1.60</title>
+            <pubDate>Fri, 04 Dec 2026 17:04:56 -0700</pubDate>
+            <sparkle:version>172</sparkle:version>
+            <sparkle:shortVersionString>1.1.60</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[The services column and Info, Activity, Requirements, and Logs tabs are back. Workspace problems remain visible above every tab, with recovery progress, relevant diagnostics, and a copyable support report. A running server no longer hides a crashed app or failed project checks.
-
-Weft attempts recovery for recognized service, app-launch, and setup failures, respecting paused services and restart preferences. Saving a required key with Save and Continue resumes startup. Failures that need more work remain visible with their error details.
-
-Assigned agents can refresh workspace settings derived from an approved recipe and continue their operation using their own claim. Weft records the change and clears matching requests for settings already applied. Explicit owner review policies remain in effect; approving a remaining setup request continues its pending start.
-
-After updating, quit and reopen Weft once.
+            <description sparkle:format="markdown"><![CDATA[Restores individual agent portraits when using Grok Bot 1.7. Weft reads each bot’s shape and color from the installed app.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.59/Weft-1.1.59-arm64.dmg" length="20616579" type="application/octet-stream" sparkle:edSignature="kSDPA+Zx8t76Y/hatai7wsuMMa5SDMqJnw0Frf+hnpNM+q+nhIA9sevW7hcEaHyqwjn4ppqU0ELcHgVoKUHACw=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.60/Weft-1.1.60-arm64.dmg" length="20618093" type="application/octet-stream" sparkle:edSignature="br67BjbEK2LZHZbIWetV/SzopqVnkgHEh4fWbY4ZUQ0vpFi7V7HUkgZgWrzLJ/IqYxnMCWgp3p2FdMyFTO1NDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: f7XiD1GkolugHlYJWcYVF9HQZy8YIgyxpALnenHdsvl6OqA/m7ewEx4HTk8FwvlHaYxKKdDbwzsRg0MmqVNTDg==
-length: 2127
+edSignature: +kTgEyUurEe5iCb40ypuuRuNv9ihqiOsyPksfTqKQSjZdQt1zyZt83oT1m5ZvP/EsED66kw+XQwT8+qcv/xiBg==
+length: 1336
 -->
