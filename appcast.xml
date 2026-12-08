@@ -4,18 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.63</title>
-            <pubDate>Sat, 05 Dec 2026 12:02:03 -0700</pubDate>
-            <sparkle:version>175</sparkle:version>
-            <sparkle:shortVersionString>1.1.63</sparkle:shortVersionString>
+            <title>1.1.64</title>
+            <pubDate>Tue, 08 Dec 2026 08:02:50 -0700</pubDate>
+            <sparkle:version>176</sparkle:version>
+            <sparkle:shortVersionString>1.1.64</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Actor workspaces now get separate local storage for supported package services. Weft checks that the API responds before marking the service ready.
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.64
+
+- Restore agent portraits with Grok Bot 1.9.
+- Show saved conversation history and session controls for assigned Claude Code and Cursor workspaces even without a linked session.
+- Keep New Conversation available alongside Resume.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.63/Weft-1.1.63-arm64.dmg" length="20684063" type="application/octet-stream" sparkle:edSignature="rZZX/X8DnYk6eWc3pS3ZisaahdLjpZyWNsZX8rCZPCmoDZJB8UaYF7XaCiT+wgmuSVtxOJUgqhb6hGDtn25UBw=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.64/Weft-1.1.64-arm64.dmg" length="20686477" type="application/octet-stream" sparkle:edSignature="V3CuBIa1qNQfpUoe8LiegX9shwPkQHnwbJvBf0Jb2nxzkHVbgr4v2dCl2JEpQ+tqnxDzrJteyaRjWVpVmvkABA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: a3VdE49y4diqxf3PQrOjIA+3JPQFGMFt2Yace5obTW+4WyR88jRxYR0eW9w1z2YCQ6VrYXYF5EvASqg3wIvJCw==
-length: 1359
+edSignature: wVEZt+GuA6MfOq91uXZiRhj5DqoNolxK6aCKCC6+Bpp0NqzXIHH5B1QFvSN0YyFnubdmXt3UyVC0XiHmcbfYBw==
+length: 1456
 -->
