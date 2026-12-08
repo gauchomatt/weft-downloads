@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.64</title>
-            <pubDate>Tue, 08 Dec 2026 08:02:50 -0700</pubDate>
-            <sparkle:version>176</sparkle:version>
-            <sparkle:shortVersionString>1.1.64</sparkle:shortVersionString>
+            <title>1.1.65</title>
+            <pubDate>Tue, 08 Dec 2026 08:37:02 -0700</pubDate>
+            <sparkle:version>177</sparkle:version>
+            <sparkle:shortVersionString>1.1.65</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.64
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.65
 
-- Restore agent portraits with Grok Bot 1.9.
-- Show saved conversation history and session controls for assigned Claude Code and Cursor workspaces even without a linked session.
-- Keep New Conversation available alongside Resume.
+- Add Resume, New Conversation, and Recent Conversations controls for Codex and Claude Desktop, scoped to the selected workspace.
+- Add Open Agent Conversation for connected Grok Bot agents, opening the agent’s existing conversation in Grok Bot.
+- Preserve native app, workspace, and account context when reopening conversations after a restart.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.64/Weft-1.1.64-arm64.dmg" length="20686477" type="application/octet-stream" sparkle:edSignature="V3CuBIa1qNQfpUoe8LiegX9shwPkQHnwbJvBf0Jb2nxzkHVbgr4v2dCl2JEpQ+tqnxDzrJteyaRjWVpVmvkABA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.65/Weft-1.1.65-arm64.dmg" length="20748813" type="application/octet-stream" sparkle:edSignature="1pjnFCRV9RTjdY3g/RsclFnfDXZpnz4RCI58VgzppnnXM6UlQfVfSm5jNF1R1YZgE3iQJCAkHeIItrkFI2swBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wVEZt+GuA6MfOq91uXZiRhj5DqoNolxK6aCKCC6+Bpp0NqzXIHH5B1QFvSN0YyFnubdmXt3UyVC0XiHmcbfYBw==
-length: 1456
+edSignature: vs6690ZgpwGcxXf5HWcRH2CPkgyGczr07qaqWa4x5jQu32T4/8flEDTnDxuvfO0dzhOx34PN96owSNwp6UYjAw==
+length: 1574
 -->
