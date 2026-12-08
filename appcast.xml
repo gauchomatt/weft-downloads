@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.65</title>
-            <pubDate>Tue, 08 Dec 2026 08:37:02 -0700</pubDate>
-            <sparkle:version>177</sparkle:version>
-            <sparkle:shortVersionString>1.1.65</sparkle:shortVersionString>
+            <title>1.1.66</title>
+            <pubDate>Tue, 08 Dec 2026 09:14:15 -0700</pubDate>
+            <sparkle:version>178</sparkle:version>
+            <sparkle:shortVersionString>1.1.66</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.65
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.66
 
-- Add Resume, New Conversation, and Recent Conversations controls for Codex and Claude Desktop, scoped to the selected workspace.
-- Add Open Agent Conversation for connected Grok Bot agents, opening the agent’s existing conversation in Grok Bot.
-- Preserve native app, workspace, and account context when reopening conversations after a restart.
+- Center the Recent Conversations empty state and clarify how to start a conversation.
+- Enforce resolved local ports when launching inferred Node web services, keeping framework configuration and health checks aligned.
+- Preserve assigned worktree and routed-service ports ahead of inferred defaults.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.65/Weft-1.1.65-arm64.dmg" length="20748813" type="application/octet-stream" sparkle:edSignature="1pjnFCRV9RTjdY3g/RsclFnfDXZpnz4RCI58VgzppnnXM6UlQfVfSm5jNF1R1YZgE3iQJCAkHeIItrkFI2swBA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.66/Weft-1.1.66-arm64.dmg" length="20751089" type="application/octet-stream" sparkle:edSignature="rW0y6VBm62unUjLKfw37RIUjG3h5KAKFDRSsc2a4ZpeMdER198WBGcVVKfGAfz/egcDl9CrPguOron5BDzLABg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vs6690ZgpwGcxXf5HWcRH2CPkgyGczr07qaqWa4x5jQu32T4/8flEDTnDxuvfO0dzhOx34PN96owSNwp6UYjAw==
-length: 1574
+edSignature: 3tzAIsS6HfOMFvS1YwjOGaMh6FZfdEnpmRQNpyyz/iJCXYtbF3KCuwfEPTgUNaTyqewOqw0iorUQw4GAsqApAA==
+length: 1528
 -->
