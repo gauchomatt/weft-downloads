@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.69</title>
-            <pubDate>Tue, 08 Dec 2026 13:05:16 -0700</pubDate>
-            <sparkle:version>181</sparkle:version>
-            <sparkle:shortVersionString>1.1.69</sparkle:shortVersionString>
+            <title>1.1.70</title>
+            <pubDate>Tue, 08 Dec 2026 14:07:02 -0700</pubDate>
+            <sparkle:version>182</sparkle:version>
+            <sparkle:shortVersionString>1.1.70</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.69
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.70
 
-- Match Grok Bot’s roster avatar shapes for agents using default artwork.
-- Fit complete avatar silhouettes with a small transparent margin so pointed and tilted shapes do not clip.
-- Keep desktop Launch requests pending while another workspace in the repository finishes preparation, instead of immediately showing an error.
+- Enable Launch as soon as the selected workspace is ready, while other workspaces continue restoring in the background.
+- Show the selected workspace’s own restoration state in its overview.
+- Keep Launch blocked during that workspace’s reconciliation, setup, and service changes.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.69/Weft-1.1.69-arm64.dmg" length="20759478" type="application/octet-stream" sparkle:edSignature="6Qj33hkET97yrKRCob6d63Il0G8vQlbrVvzLh90h/+xH/zJWlGnJB6qRe/MikZ0n3hjxATZKocplDmlZfvQKCA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.70/Weft-1.1.70-arm64.dmg" length="22440266" type="application/octet-stream" sparkle:edSignature="G7390XKWQyXmDBX8GuKpYVLAmHfXjjFJN5SKgeqja2E1Ogpl9L9Zt/mbKA25P3HsWV6LA2Cj8uyY9/wkDcP2BQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QY6lLndmV5fJXTE0X/qwXx4Y20ZNDCTcInSEmy3fMOxDYSSPh60r4PjyJvfwwWHagp/b1exaElLsjyWjOR/sDg==
-length: 1554
+edSignature: sn4BTkn5X+b1emL76JH+R47tl+qy5KbyCdiiBdZJyrhsPJX3ytu2vcboShxGE13W2ew2aRG7Q0t3URnuysyECA==
+length: 1512
 -->
