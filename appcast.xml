@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.66</title>
-            <pubDate>Tue, 08 Dec 2026 09:14:15 -0700</pubDate>
-            <sparkle:version>178</sparkle:version>
-            <sparkle:shortVersionString>1.1.66</sparkle:shortVersionString>
+            <title>1.1.67</title>
+            <pubDate>Tue, 08 Dec 2026 11:49:19 -0700</pubDate>
+            <sparkle:version>179</sparkle:version>
+            <sparkle:shortVersionString>1.1.67</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.66
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.67
 
-- Center the Recent Conversations empty state and clarify how to start a conversation.
-- Enforce resolved local ports when launching inferred Node web services, keeping framework configuration and health checks aligned.
-- Preserve assigned worktree and routed-service ports ahead of inferred defaults.
+- Prepare a selected branch and start its services in one worktree start command.
+- Validate branch and base selections before reserving a workspace, so invalid requests leave no reservation behind.
+- Support branch and base options consistently through the command-line and MCP tools.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.66/Weft-1.1.66-arm64.dmg" length="20751089" type="application/octet-stream" sparkle:edSignature="rW0y6VBm62unUjLKfw37RIUjG3h5KAKFDRSsc2a4ZpeMdER198WBGcVVKfGAfz/egcDl9CrPguOron5BDzLABg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.67/Weft-1.1.67-arm64.dmg" length="20753282" type="application/octet-stream" sparkle:edSignature="9qjR8bzgswGaMGL5dLkDIc7L+d/SiarMQXEg+jxO2FHEj2QAc3O0LoWV41p/SSOSs1sTtOXyVxGNSSqZh91yBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3tzAIsS6HfOMFvS1YwjOGaMh6FZfdEnpmRQNpyyz/iJCXYtbF3KCuwfEPTgUNaTyqewOqw0iorUQw4GAsqApAA==
-length: 1528
+edSignature: wIKcyusTx1iw4sFpTegkXig8cyfufUR7Wx69y9xhXPmdkVTXD9ER6UmdyI+wRVTY8O5gIGCB9Uqf6tYBsloaAQ==
+length: 1512
 -->
