@@ -4,22 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.70</title>
-            <pubDate>Tue, 08 Dec 2026 14:07:02 -0700</pubDate>
-            <sparkle:version>182</sparkle:version>
-            <sparkle:shortVersionString>1.1.70</sparkle:shortVersionString>
+            <title>1.1.71</title>
+            <pubDate>Wed, 09 Dec 2026 20:31:03 -0700</pubDate>
+            <sparkle:version>183</sparkle:version>
+            <sparkle:shortVersionString>1.1.71</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.70
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.71
 
-- Enable Launch as soon as the selected workspace is ready, while other workspaces continue restoring in the background.
-- Show the selected workspace’s own restoration state in its overview.
-- Keep Launch blocked during that workspace’s reconciliation, setup, and service changes.
+- Recipe approvals remain valid while agents edit code, commit work, or create sibling checkouts. Changed commands, workspace settings, branches, and checkout ownership still require a fresh review.
+- Recipe reviews compare approved source commands and retain the selected repository or private recipe and the checkout's active settings.
+- Private checkout recipes work consistently even without a checked-in recipe file.
+- Repair approvals for copying missing setup files remain valid during normal editing. Service setting changes preserve approval when file-copy rules and expanded environment values are unchanged.
+- Building a service without a build action explains the missing configuration instead of creating an approval that cannot succeed.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.70/Weft-1.1.70-arm64.dmg" length="22440266" type="application/octet-stream" sparkle:edSignature="G7390XKWQyXmDBX8GuKpYVLAmHfXjjFJN5SKgeqja2E1Ogpl9L9Zt/mbKA25P3HsWV6LA2Cj8uyY9/wkDcP2BQ=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.71/Weft-1.1.71-arm64.dmg" length="20768809" type="application/octet-stream" sparkle:edSignature="julKxAgGJLG0zCu9qS8DngQ0xxo2P9B1K+7XsinJ87MB8tVd4oaNl6msomUMKdk5z4yuIoHLygkEMeVeA9DpBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sn4BTkn5X+b1emL76JH+R47tl+qy5KbyCdiiBdZJyrhsPJX3ytu2vcboShxGE13W2ew2aRG7Q0t3URnuysyECA==
-length: 1512
+edSignature: 1iUVJDV1vYtpTiOhAe9BGSbUwQcPr5amsHeRxxNoz65WH9FCZL1rBTDzd8GE8YESPsa+4cMZ6TKnEPESdNbhDA==
+length: 1977
 -->
