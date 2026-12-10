@@ -4,20 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.73</title>
-            <pubDate>Thu, 10 Dec 2026 07:45:11 -0700</pubDate>
-            <sparkle:version>185</sparkle:version>
-            <sparkle:shortVersionString>1.1.73</sparkle:shortVersionString>
+            <title>1.1.74</title>
+            <pubDate>Thu, 10 Dec 2026 08:00:56 -0700</pubDate>
+            <sparkle:version>186</sparkle:version>
+            <sparkle:shortVersionString>1.1.74</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.73
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.74
 
-- Restore individual agent avatars with Grok Bot 1.10.1.
+- Keep verified agent avatars across Grok Bot graphics updates and Weft restarts, with separate light and dark artwork.
+- Match saved artwork to the current account, agent, shape, and color; avatar edits and custom photos never reuse an outdated shape.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.73/Weft-1.1.73-arm64.dmg" length="20794165" type="application/octet-stream" sparkle:edSignature="vunCVrQMdD/SLVct+uph5p7gWROsx/52Bt1J8LGC28drcshK+kLNbm7+SQOx5f34L8UklOeP5XG4oC61P20pAA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.74/Weft-1.1.74-arm64.dmg" length="20824037" type="application/octet-stream" sparkle:edSignature="iFpkDioJ8x2W94ZqRk5uYSiPfkZBngZhkxFk7Be9/JgVGi3Yec67/12JId+jTOscH7K5A3+eO0E6/Bo+DxycDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lAxzGu6qlzDhgMVDljAw4bTHR71++HO5lYlTUz9AUIsTyvAdubnEhXmE9Tlhf1VJZxXsYMcm1RFjHqJ1IvbUAQ==
-length: 1283
+edSignature: 3zdPXc3sw9EX0DEX1LD4/3pByvE7AR3TpIwgXpdX7eLuk61NjMwppaCHIUXhpYAL99AV36xQXyDyXkBdhd9vAw==
+length: 1479
 -->
