@@ -4,24 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.71</title>
-            <pubDate>Wed, 09 Dec 2026 20:31:03 -0700</pubDate>
-            <sparkle:version>183</sparkle:version>
-            <sparkle:shortVersionString>1.1.71</sparkle:shortVersionString>
+            <title>1.1.72</title>
+            <pubDate>Wed, 09 Dec 2026 23:04:45 -0700</pubDate>
+            <sparkle:version>184</sparkle:version>
+            <sparkle:shortVersionString>1.1.72</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.71
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.72
 
-- Recipe approvals remain valid while agents edit code, commit work, or create sibling checkouts. Changed commands, workspace settings, branches, and checkout ownership still require a fresh review.
-- Recipe reviews compare approved source commands and retain the selected repository or private recipe and the checkout's active settings.
-- Private checkout recipes work consistently even without a checked-in recipe file.
-- Repair approvals for copying missing setup files remain valid during normal editing. Service setting changes preserve approval when file-copy rules and expanded environment values are unchanged.
-- Building a service without a build action explains the missing configuration instead of creating an approval that cannot succeed.
+- Let assigned agents manage recipe changes by default, including services, commands, setup, environment, file-copy rules, and private recipes. Current project claims, exact source checks, and decision history remain required. Custom project policies remain available.
+- Complete agent-approved file-copy repairs instead of repeatedly requesting approval for the same operation.
+- Keep recipe review content scrollable, make disclosure controls clickable, and show the requested action before the detailed diff.
+- Show the checkout's project-local CLI name when choosing an agent, preserving readable names across projects.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.71/Weft-1.1.71-arm64.dmg" length="20768809" type="application/octet-stream" sparkle:edSignature="julKxAgGJLG0zCu9qS8DngQ0xxo2P9B1K+7XsinJ87MB8tVd4oaNl6msomUMKdk5z4yuIoHLygkEMeVeA9DpBw=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.72/Weft-1.1.72-arm64.dmg" length="20793235" type="application/octet-stream" sparkle:edSignature="LdS6TT28+75qdb6y5Np+83dyD+JwJPTXSgHjZpwDc1v2Ocavmw3u6v5iiIlQT2pwxpZprYWWZJQKaPVn+AqODg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1iUVJDV1vYtpTiOhAe9BGSbUwQcPr5amsHeRxxNoz65WH9FCZL1rBTDzd8GE8YESPsa+4cMZ6TKnEPESdNbhDA==
-length: 1977
+edSignature: ZjzvddpPTmQeNAxdVJVJZxmOhjwqoFazkirh9FUPwb3CTtDlL7c1zBFPJ4vdCYRo+QNvz2vytM//0hhhbemUCg==
+length: 1850
 -->
