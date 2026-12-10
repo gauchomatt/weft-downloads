@@ -4,23 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.75</title>
-            <pubDate>Thu, 10 Dec 2026 10:06:56 -0700</pubDate>
-            <sparkle:version>187</sparkle:version>
-            <sparkle:shortVersionString>1.1.75</sparkle:shortVersionString>
+            <title>1.1.76</title>
+            <pubDate>Thu, 10 Dec 2026 10:51:37 -0700</pubDate>
+            <sparkle:version>188</sparkle:version>
+            <sparkle:shortVersionString>1.1.76</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.75
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.76
 
-- Retire a recovered service’s earlier startup error after a newer successful start; preserve current failures and failed builds.
-- Describe failed service operations accurately instead of reporting that a running workspace could not open.
-- Wait through temporary repository contention in the app and CLI when restoring or controlling a workspace, without repeating executed failures or skipping approvals.
-- Allow more time for local agent access to become ready and distinguish startup delays from disabled access.
+- Keep inferred previews launched through shell wrappers on the same port as their readiness checks.
+- Rebase checkout-local private setup paths when moving worktrees, retaining recovery copies and normal recipe review.
+- Report a continuing optional-service health failure once per incident, and clear it when the service responds again.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.75/Weft-1.1.75-arm64.dmg" length="21253357" type="application/octet-stream" sparkle:edSignature="1I0nbV+MSLw9kFiwf5740wcKeWb2HhRC/oBYZcH+I8IwHTsMZrI1vzoLfPZ1MeOfRp43ti5QxCG6h0ZTr7qkAg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.76/Weft-1.1.76-arm64.dmg" length="21255404" type="application/octet-stream" sparkle:edSignature="7V0rV0t1N5SXt4tbCj9/wR8cFjeMOL6D4GNxs0kIUv8FXnRBkt1UePB1HyZksTAlTbi1VanzBBybW6ysD5mqAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3TlawVaGcn3FUZGeoJqpcymTx7j1LUY3tbtqlgWIit0Nvl1A4/29RxTO3/XL8OJgombnktTgpkTH+L4NTWUMAw==
-length: 1746
+edSignature: 21UWvinYlQGFtiwLvcy1n7uiPaNHNFbuHTIuw09wFpNEHgkfkiCFlszoQhz2GtbQcFFrHbL4LA9TfkbexUX8Bw==
+length: 1565
 -->
