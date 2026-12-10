@@ -4,23 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.72</title>
-            <pubDate>Wed, 09 Dec 2026 23:04:45 -0700</pubDate>
-            <sparkle:version>184</sparkle:version>
-            <sparkle:shortVersionString>1.1.72</sparkle:shortVersionString>
+            <title>1.1.73</title>
+            <pubDate>Thu, 10 Dec 2026 07:45:11 -0700</pubDate>
+            <sparkle:version>185</sparkle:version>
+            <sparkle:shortVersionString>1.1.73</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.72
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.73
 
-- Let assigned agents manage recipe changes by default, including services, commands, setup, environment, file-copy rules, and private recipes. Current project claims, exact source checks, and decision history remain required. Custom project policies remain available.
-- Complete agent-approved file-copy repairs instead of repeatedly requesting approval for the same operation.
-- Keep recipe review content scrollable, make disclosure controls clickable, and show the requested action before the detailed diff.
-- Show the checkout's project-local CLI name when choosing an agent, preserving readable names across projects.
+- Restore individual agent avatars with Grok Bot 1.10.1.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.72/Weft-1.1.72-arm64.dmg" length="20793235" type="application/octet-stream" sparkle:edSignature="LdS6TT28+75qdb6y5Np+83dyD+JwJPTXSgHjZpwDc1v2Ocavmw3u6v5iiIlQT2pwxpZprYWWZJQKaPVn+AqODg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.73/Weft-1.1.73-arm64.dmg" length="20794165" type="application/octet-stream" sparkle:edSignature="vunCVrQMdD/SLVct+uph5p7gWROsx/52Bt1J8LGC28drcshK+kLNbm7+SQOx5f34L8UklOeP5XG4oC61P20pAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZjzvddpPTmQeNAxdVJVJZxmOhjwqoFazkirh9FUPwb3CTtDlL7c1zBFPJ4vdCYRo+QNvz2vytM//0hhhbemUCg==
-length: 1850
+edSignature: lAxzGu6qlzDhgMVDljAw4bTHR71++HO5lYlTUz9AUIsTyvAdubnEhXmE9Tlhf1VJZxXsYMcm1RFjHqJ1IvbUAQ==
+length: 1283
 -->
