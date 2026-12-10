@@ -4,21 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.74</title>
-            <pubDate>Thu, 10 Dec 2026 08:00:56 -0700</pubDate>
-            <sparkle:version>186</sparkle:version>
-            <sparkle:shortVersionString>1.1.74</sparkle:shortVersionString>
+            <title>1.1.75</title>
+            <pubDate>Thu, 10 Dec 2026 10:06:56 -0700</pubDate>
+            <sparkle:version>187</sparkle:version>
+            <sparkle:shortVersionString>1.1.75</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.74
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.75
 
-- Keep verified agent avatars across Grok Bot graphics updates and Weft restarts, with separate light and dark artwork.
-- Match saved artwork to the current account, agent, shape, and color; avatar edits and custom photos never reuse an outdated shape.
+- Retire a recovered service’s earlier startup error after a newer successful start; preserve current failures and failed builds.
+- Describe failed service operations accurately instead of reporting that a running workspace could not open.
+- Wait through temporary repository contention in the app and CLI when restoring or controlling a workspace, without repeating executed failures or skipping approvals.
+- Allow more time for local agent access to become ready and distinguish startup delays from disabled access.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.74/Weft-1.1.74-arm64.dmg" length="20824037" type="application/octet-stream" sparkle:edSignature="iFpkDioJ8x2W94ZqRk5uYSiPfkZBngZhkxFk7Be9/JgVGi3Yec67/12JId+jTOscH7K5A3+eO0E6/Bo+DxycDg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.75/Weft-1.1.75-arm64.dmg" length="21253357" type="application/octet-stream" sparkle:edSignature="1I0nbV+MSLw9kFiwf5740wcKeWb2HhRC/oBYZcH+I8IwHTsMZrI1vzoLfPZ1MeOfRp43ti5QxCG6h0ZTr7qkAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3zdPXc3sw9EX0DEX1LD4/3pByvE7AR3TpIwgXpdX7eLuk61NjMwppaCHIUXhpYAL99AV36xQXyDyXkBdhd9vAw==
-length: 1479
+edSignature: 3TlawVaGcn3FUZGeoJqpcymTx7j1LUY3tbtqlgWIit0Nvl1A4/29RxTO3/XL8OJgombnktTgpkTH+L4NTWUMAw==
+length: 1746
 -->
