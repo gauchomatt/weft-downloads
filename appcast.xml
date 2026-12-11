@@ -4,22 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.76</title>
-            <pubDate>Thu, 10 Dec 2026 10:51:37 -0700</pubDate>
-            <sparkle:version>188</sparkle:version>
-            <sparkle:shortVersionString>1.1.76</sparkle:shortVersionString>
+            <title>1.1.77</title>
+            <pubDate>Fri, 11 Dec 2026 09:20:28 -0700</pubDate>
+            <sparkle:version>189</sparkle:version>
+            <sparkle:shortVersionString>1.1.77</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.76
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.77
 
-- Keep inferred previews launched through shell wrappers on the same port as their readiness checks.
-- Rebase checkout-local private setup paths when moving worktrees, retaining recovery copies and normal recipe review.
-- Report a continuing optional-service health failure once per incident, and clear it when the service responds again.
+- Choose Claude Desktop, Claude Code, Grok Build CLI, or Grok Build Agent Desktop App separately when connecting an agent. Codex remains available.
+- Remember each workspace’s interface preference without changing its agent identity, reservation, branch, or folder.
+- Open Grok Build’s graphical Agents window for the desktop option. Its workspace selector may still need you to choose the connected worktree.
+- After a successful connection and launch, close the setup dialogs and select the connected workspace in Weft. Setup or launch failures remain available for review and retry.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.76/Weft-1.1.76-arm64.dmg" length="21255404" type="application/octet-stream" sparkle:edSignature="7V0rV0t1N5SXt4tbCj9/wR8cFjeMOL6D4GNxs0kIUv8FXnRBkt1UePB1HyZksTAlTbi1VanzBBybW6ysD5mqAw=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.77/Weft-1.1.77-arm64.dmg" length="21302246" type="application/octet-stream" sparkle:edSignature="O/kLvGZgpExBbqOM5kyF7pt96bAl1X1HvFdNqElb6iwuWucCZt/+tYT9yAqVOh5SrXVmGn49sjpR/EOc30+YAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 21UWvinYlQGFtiwLvcy1n7uiPaNHNFbuHTIuw09wFpNEHgkfkiCFlszoQhz2GtbQcFFrHbL4LA9TfkbexUX8Bw==
-length: 1565
+edSignature: y2Ho0/ux2+tY0fy8Cnqi60jhVs0Ijmtw7HmOe30arucYPmuEFpc85v/i3C9+b7QXZWXgxEyX+oNVsa7AS5FbBA==
+length: 1816
 -->
