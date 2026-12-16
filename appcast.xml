@@ -4,21 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.78</title>
-            <pubDate>Tue, 15 Dec 2026 08:48:33 -0700</pubDate>
-            <sparkle:version>190</sparkle:version>
-            <sparkle:shortVersionString>1.1.78</sparkle:shortVersionString>
+            <title>1.1.79</title>
+            <pubDate>Wed, 16 Dec 2026 08:18:06 -0700</pubDate>
+            <sparkle:version>191</sparkle:version>
+            <sparkle:shortVersionString>1.1.79</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.78
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.79
 
-- Choose another project after an unsuccessful first-time setup without restarting Weft.
-- Copy connection instructions for Grok Bot when automatic setup delivery is unavailable.
+- Selecting a project or worktree opens its details without starting services.
+- Main reconnects to surviving services after launch and leaves stopped services off. Start or stop Main services from its context menu.
+- Connected Cursor and Claude Code shell hooks direct Git worktree creation through Weft's registered workspace and approval flow.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.78/Weft-1.1.78-arm64.dmg" length="22986488" type="application/octet-stream" sparkle:edSignature="fguFsCNm6Cez/BXc9Xp758tCnVwbW/JBqX8TPTyMu8+Eq0t3NPhrP/PRapZUXgm9x4wdUrT6Iojgz4oMvX/DDw=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.79/Weft-1.1.79-arm64.dmg" length="20776841" type="application/octet-stream" sparkle:edSignature="gf/l5opg51O2KrKif89QbGWQlG0yMcbOYAYvVtaZEBoOA2h1b24Si0RRHUPBRySMDWlrCF6zHfsOygWPhvfsAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aSdvSz7rirBFLTptsd+KLjyydjHLbLQC4+M61jS6EdDJXkTbt36jP0coWWC1vpS6FNVmaZ8e5vJnQ9CVHbbmAA==
-length: 1405
+edSignature: js0ROshKk3/HWttPNMhStbf/ze6Jn3I76RCPEIgXVduI64ukz6DWikstvplFqIdYmh5XFh72PNBcJRMOV2O+Bw==
+length: 1573
 -->
