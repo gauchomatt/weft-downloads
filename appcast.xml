@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.79</title>
-            <pubDate>Wed, 16 Dec 2026 08:18:06 -0700</pubDate>
-            <sparkle:version>191</sparkle:version>
-            <sparkle:shortVersionString>1.1.79</sparkle:shortVersionString>
+            <title>1.1.80</title>
+            <pubDate>Wed, 16 Dec 2026 08:47:50 -0700</pubDate>
+            <sparkle:version>192</sparkle:version>
+            <sparkle:shortVersionString>1.1.80</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.79
+            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.80
 
-- Selecting a project or worktree opens its details without starting services.
-- Main reconnects to surviving services after launch and leaves stopped services off. Start or stop Main services from its context menu.
-- Connected Cursor and Claude Code shell hooks direct Git worktree creation through Weft's registered workspace and approval flow.
+- Automatic Grok Bot connections reuse the bot's stable account identity when an older local worker has the same name.
+- Local workers cannot adopt a registered or owned Grok Bot's name.
+- Connecting a workspace to Grok Bot clears stale local app and session associations while preserving its files, branch, ports, and checkout identity.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.79/Weft-1.1.79-arm64.dmg" length="20776841" type="application/octet-stream" sparkle:edSignature="gf/l5opg51O2KrKif89QbGWQlG0yMcbOYAYvVtaZEBoOA2h1b24Si0RRHUPBRySMDWlrCF6zHfsOygWPhvfsAg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.80/Weft-1.1.80-arm64.dmg" length="20795092" type="application/octet-stream" sparkle:edSignature="RahCCCu9/VFQTJinutid9Qedx8e5FdwOykPFx5EWxM/xCOWbuSko8VjolLdMEMAiS40jiGOfvxuqeyu5bB5EAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: js0ROshKk3/HWttPNMhStbf/ze6Jn3I76RCPEIgXVduI64ukz6DWikstvplFqIdYmh5XFh72PNBcJRMOV2O+Bw==
-length: 1573
+edSignature: cBcrzfDwGifWFsyU1KEPUIConVKFzJJ7Xp7lDf8SmB0DXC6Ll9U+VJUehfLjPEj0iFg8t1MWI5QFfrMOcTASAw==
+length: 1564
 -->
