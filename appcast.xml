@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.83</title>
-            <pubDate>Fri, 18 Dec 2026 09:42:10 -0700</pubDate>
-            <sparkle:version>195</sparkle:version>
-            <sparkle:shortVersionString>1.1.83</sparkle:shortVersionString>
+            <title>1.1.84</title>
+            <pubDate>Fri, 18 Dec 2026 10:29:57 -0700</pubDate>
+            <sparkle:version>196</sparkle:version>
+            <sparkle:shortVersionString>1.1.84</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[New actors reuse app connections configured during onboarding. Pick a suggested name directly from the name row or enter your own. Development builds launched outside an app bundle now skip macOS notification delivery.
+            <description sparkle:format="markdown"><![CDATA[Weft keeps running project services and their open connections alive across app updates, including services in Main. The sidebar shows the current Git branch beneath each actor’s name.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.83/Weft-1.1.83-arm64.dmg" length="21340484" type="application/octet-stream" sparkle:edSignature="6nSvajcPbnbX1jXOGVlXj8F9ylE6ooa/8FxJWIda7tEQlN0EdkE99xfIVlnncZpk+cpqVmXWOtFsBC1EaXuCCg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.84/Weft-1.1.84-arm64.dmg" length="21336301" type="application/octet-stream" sparkle:edSignature="CgR74irrl+rvMzb3OHODfdFgN/nu6VOJbs3IdUyJdgbFfKPcSKyv99GSxzBSJHmwMSvRAp45RfDHo1U0JRkaBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: maZRzCC8bqUR0HcgRT7802oo5Rd+og9pYL/GxSqDnmTsjLXwnljmuU7ynh+4dtSTt37+vZ1gHlFmAjuVzLLkDQ==
-length: 1430
+edSignature: W65J98rMHZi+CK8OKJXiAN1v2Vjh+qPKsgU8+jdo7sqb79f+oAJ6JplGhZ4yfWEQFDXpxI/bSaNDo7tFseoqBA==
+length: 1398
 -->
