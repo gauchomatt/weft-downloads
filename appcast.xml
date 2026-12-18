@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.85</title>
-            <pubDate>Fri, 18 Dec 2026 10:41:03 -0700</pubDate>
-            <sparkle:version>197</sparkle:version>
-            <sparkle:shortVersionString>1.1.85</sparkle:shortVersionString>
+            <title>1.1.86</title>
+            <pubDate>Fri, 18 Dec 2026 11:09:42 -0700</pubDate>
+            <sparkle:version>198</sparkle:version>
+            <sparkle:shortVersionString>1.1.86</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Expand a failed check’s diagnostics with Show more, then choose Show less to return to the summary.
+            <description sparkle:format="markdown"><![CDATA[One Mac-wide setting lets actors across your Weft projects start new tasks from fresh origin/main and include their actor name in new branches. Weft preserves existing work and reports when a checkout needs attention.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.85/Weft-1.1.85-arm64.dmg" length="21339892" type="application/octet-stream" sparkle:edSignature="ElfvxvOpziw1EhcdqWYUR2BHtGrlHPlJcNayVRF0wLA6+b4bYAmh78QAASBu3/b+LlJJ7ASPBtIaeoh4WnMnBA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.86/Weft-1.1.86-arm64.dmg" length="21409613" type="application/octet-stream" sparkle:edSignature="I2d3IFsTwfuP4sSpMtbCuuhgAlzg8gt+A1rUrxD9PAd0nfHdlllxqFnwEtgBWLHZMpSBtAMX8mH59nYoN3daBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GVEJsWB6SlFKk9+Prc7flo17ZaBuGqGwhsODby2DryID9eUfPMkUhTeLGNbqKR4UyU8nRBPiZTC/DVFOH4bzDw==
-length: 1313
+edSignature: oCn5x0qt8wnpg2/oNst3s1KrM3VS11DPDFFQlljy6UMSkqBvzpMgxywb9b22knP9DLYBZMYcCdW1QGp2t5VRAw==
+length: 1429
 -->
