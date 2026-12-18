@@ -4,22 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.81</title>
-            <pubDate>Wed, 16 Dec 2026 17:09:55 -0700</pubDate>
-            <sparkle:version>193</sparkle:version>
-            <sparkle:shortVersionString>1.1.81</sparkle:shortVersionString>
+            <title>1.1.82</title>
+            <pubDate>Fri, 18 Dec 2026 09:17:11 -0700</pubDate>
+            <sparkle:version>194</sparkle:version>
+            <sparkle:shortVersionString>1.1.82</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Weft 1.1.81
-
-- Fix a launch crash when loading agent icons after installing or updating Weft.
-- Load bundled artwork from the installed application and use fallback icons if artwork is unavailable.
-- Correct Swift version detection when the toolchain also reports a separate driver version.
+            <description sparkle:format="markdown"><![CDATA[The project + button now starts with an application choice. Choose an available suggested name or type your own to create an actor and its worktree in the selected project. Use an existing agent to reopen or connect its workspace.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.81/Weft-1.1.81-arm64.dmg" length="21322873" type="application/octet-stream" sparkle:edSignature="CSwwHRq1P0MYQ/jOZwmFNFMZyoYkunQJhWeuxTlDHquzySctiuDClOP0/AYJLj0vX4n5ZcckZkoDtS/b0g2nCA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.82/Weft-1.1.82-arm64.dmg" length="21325798" type="application/octet-stream" sparkle:edSignature="41kHeEkKKR12IWOY2mbwDnKs5yuokZsmP+aQxw36rvGilbCDpmM7SHaTPBVgku1nbrYQz4M6dFIGqmZ7zhndCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qRdRpyBYSElGtX1GfCquAmuiqe9bX+/FMNAqKxsXBN1rKNpjx0ys6QVXvAcHE40ajHHou+PrN7i+SniZlSLoDw==
-length: 1504
+edSignature: twxu5gpDPMQSWlBYpSgv+noOkDUb+QKqsfqbxyn2OHNl018A3tMTZ69IA/lK8jrFexNjgJu5yFoRG+RhAK/DCw==
+length: 1442
 -->
