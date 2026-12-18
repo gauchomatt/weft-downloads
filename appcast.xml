@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.82</title>
-            <pubDate>Fri, 18 Dec 2026 09:17:11 -0700</pubDate>
-            <sparkle:version>194</sparkle:version>
-            <sparkle:shortVersionString>1.1.82</sparkle:shortVersionString>
+            <title>1.1.83</title>
+            <pubDate>Fri, 18 Dec 2026 09:42:10 -0700</pubDate>
+            <sparkle:version>195</sparkle:version>
+            <sparkle:shortVersionString>1.1.83</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[The project + button now starts with an application choice. Choose an available suggested name or type your own to create an actor and its worktree in the selected project. Use an existing agent to reopen or connect its workspace.
+            <description sparkle:format="markdown"><![CDATA[New actors reuse app connections configured during onboarding. Pick a suggested name directly from the name row or enter your own. Development builds launched outside an app bundle now skip macOS notification delivery.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.82/Weft-1.1.82-arm64.dmg" length="21325798" type="application/octet-stream" sparkle:edSignature="41kHeEkKKR12IWOY2mbwDnKs5yuokZsmP+aQxw36rvGilbCDpmM7SHaTPBVgku1nbrYQz4M6dFIGqmZ7zhndCg=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.83/Weft-1.1.83-arm64.dmg" length="21340484" type="application/octet-stream" sparkle:edSignature="6nSvajcPbnbX1jXOGVlXj8F9ylE6ooa/8FxJWIda7tEQlN0EdkE99xfIVlnncZpk+cpqVmXWOtFsBC1EaXuCCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: twxu5gpDPMQSWlBYpSgv+noOkDUb+QKqsfqbxyn2OHNl018A3tMTZ69IA/lK8jrFexNjgJu5yFoRG+RhAK/DCw==
-length: 1442
+edSignature: maZRzCC8bqUR0HcgRT7802oo5Rd+og9pYL/GxSqDnmTsjLXwnljmuU7ynh+4dtSTt37+vZ1gHlFmAjuVzLLkDQ==
+length: 1430
 -->
