@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.87</title>
-            <pubDate>Mon, 21 Dec 2026 13:24:49 -0700</pubDate>
-            <sparkle:version>199</sparkle:version>
-            <sparkle:shortVersionString>1.1.87</sparkle:shortVersionString>
+            <title>1.1.88</title>
+            <pubDate>Tue, 22 Dec 2026 18:25:44 -0700</pubDate>
+            <sparkle:version>200</sparkle:version>
+            <sparkle:shortVersionString>1.1.88</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Fixed a branch-switching issue where Weft treated the native Claude Code session’s local listener as a running checkout service.
+            <description sparkle:format="markdown"><![CDATA[Weft now detects executable `.agents/setup.sh` scripts in Node projects and uses them to install dependencies when preparing a workspace. Projects can configure private package access and install desktop dependencies in their own setup script.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.87/Weft-1.1.87-arm64.dmg" length="21414624" type="application/octet-stream" sparkle:edSignature="M4aWKzckcLNftjEY6JkLs5XxQFy+5Fk9Q3ijhOC+F3s3+TMyCup66Rv3aXBANny/20/f9SgTK0U/aPCa19EeBA=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.88/Weft-1.1.88-arm64.dmg" length="21414474" type="application/octet-stream" sparkle:edSignature="Xs6gBaSOWssu2QKALsW3Qok6jT8yHHqQDvcqvBs3KS0DL3YCCu5JWHi9blCttpnQKT1c+oC+XytzPe5FaOevBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: DeNy24uZ+gO0rL85gY2NMNkcXjZ2vfoZmtRvvA9IImnDfM4V+dFDm3DdeEXZD4/l5MCLvIp5C0Q1xu6SiyNbCQ==
-length: 1342
+edSignature: Mc4EOR3OIFWnBNnYtPLMeLeyinQBg+JRxSeoj4NG+5IJQ+K3ENrK6xVQ95hBNsH9Ucw0QZ6sFwTlaafoZa+oDg==
+length: 1455
 -->
