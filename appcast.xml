@@ -4,22 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Weft</title>
         <item>
-            <title>1.1.90</title>
-            <pubDate>Thu, 24 Dec 2026 10:52:22 -0700</pubDate>
-            <sparkle:version>202</sparkle:version>
-            <sparkle:shortVersionString>1.1.90</sparkle:shortVersionString>
+            <title>1.1.91</title>
+            <pubDate>Thu, 24 Dec 2026 11:07:28 -0700</pubDate>
+            <sparkle:version>203</sparkle:version>
+            <sparkle:shortVersionString>1.1.91</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Collapsed sidebar projects now show how many sessions are active and how many need attention. Each workspace counts once, even when it runs several services. Idle projects stay uncluttered.
+            <description sparkle:format="markdown"><![CDATA[Project-based agent name suggestions now appear the first time you open the new agent form. The selected application and project load together.
 
-Weft no longer labels stopped or starting APIs as unavailable. Default restart rules now ignore generated browser test results and Vite caches, keeping local APIs available while tests run.
-
-This update also includes the service handoff, idle status, and agent picker improvements from Weft 1.1.89.
+Includes the recent fixes for API status, generated test files, service continuity during updates, and collapsed sidebar counts.
 ]]></description>
-            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.90/Weft-1.1.90-arm64.dmg" length="21433797" type="application/octet-stream" sparkle:edSignature="ZDXBYa6XQpLV4poCWUAz66VijVD0cH8BJ/HlqJKdJE+94fMRhlFuHJ3m/rcKwicVjw4H1gMjq6kP67BOhzF4Cw=="></enclosure>
+            <enclosure url="https://github.com/gauchomatt/weft-downloads/releases/download/v1.1.91/Weft-1.1.91-arm64.dmg" length="21442151" type="application/octet-stream" sparkle:edSignature="8o6XOELtsD56SPw0L7jrbnw74pEGn6OxTAM26nWX++7EkNCtOfG15X+gkJidju9VDI8Bzmi7vvSnzjgTLm4qAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /ELEukVv1MRNwDWu5DLlgmMRLypBP6nYmhJKwUPqxqiSqPuPrWnJBiIB42KPOFVVEN1fozrpzijzsNl434FqCA==
-length: 1701
+edSignature: VA3+J6ibYWoE+vdeH0BpfuLmSGfsw9ap63R6tvP0kTmmd+mTcLoYl1qiDDrLsiwPklxVOWW7PgxL8B4tLM++AA==
+length: 1485
 -->
